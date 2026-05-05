@@ -4,7 +4,7 @@ import requests
 
 api_url = 'http://127.0.0.1:8000/predict'
 
-st.title('House')
+st.title('HouseKG')
 GrLivArea = st.number_input('GrLivArea', min_value=0.0, step=0.1)
 YearBuilt = st.number_input('YearBuilt', min_value=0.0, step=0.1)
 GarageCars = st.number_input('GarageCars', min_value=0.0, step=0.1)
